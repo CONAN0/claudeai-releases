@@ -4,6 +4,16 @@ claudeai 是基于 [Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) 维护�
 
 本仓库提供安装包、SHA-256 校验文件及所含第三方组件的许可与对应源码附件。[查看已发布版本](https://github.com/CONAN0/claudeai-releases/releases)
 
+## 使用原作者签名和更新的桌面入口
+
+想要桌面显示 **claudeai** 名称和星芒图标、由原作者提供应用更新，可以使用这个快捷方式包。
+
+1. 安装 [Claude-Cage 上游正式版](https://github.com/Lee-xeo/Claude-Cage/releases/latest)。已安装原版完整桌面客户端可直接进行下一步。
+2. [下载桌面快捷方式 ZIP](https://raw.githubusercontent.com/CONAN0/claudeai-releases/main/shortcuts/claudeai-desktop-shortcuts.zip)，完整解压，打开“安装说明.html”。Windows 双击 `Windows/Create shortcut.cmd`，macOS 双击 `macOS/Create claudeai Shortcut.command`，Debian / Ubuntu 运行 `sh Linux/create-shortcut.sh`。
+3. 双击 **claudeai** 即可打开原版 Cage。窗口与“关于”显示上游名称和图标。Windows 和 macOS 完整版在应用内接收上游更新，按提示保存工作并重启。Linux 使用上游 Debian 包更新。
+
+原作者的签名覆盖其原版安装包和程序。快捷方式由 CONAN0 单独提供。此前安装过下方独立预览版的用户，需要另行安装原版，原版使用独立的数据目录。
+
 ## 下载 0.2.5-preview.1 测试版
 
 | 平台 | 下载 |
