@@ -4,7 +4,16 @@ claudeai 是基于 [Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) 维护�
 
 本仓库提供安装包、SHA-256 校验文件及所含第三方组件的许可与对应源码附件。[查看已发布版本](https://github.com/CONAN0/claudeai-releases/releases)
 
-首个测试版 0.2.5-preview.1 正在构建，目标包含 Windows x64、macOS Apple Silicon、macOS Intel 和 Linux x64。构建及校验通过的平台会出现在 Releases 中。
+## 下载 0.2.5-preview.1 测试版
+
+| 平台 | 下载 |
+| --- | --- |
+| macOS Apple Silicon，macOS 14 及以上 | [下载 DMG](https://github.com/CONAN0/claudeai-releases/releases/download/v0.2.5-preview.1/claudeai-0.2.5-preview.1-macos-arm64-preview.dmg) |
+| Linux x64 | [下载 DEB](https://github.com/CONAN0/claudeai-releases/releases/download/v0.2.5-preview.1/Cage-0.2.5-preview.1-linux-amd64.deb) |
+| Windows x64 | 正在构建，完成验收后补充 |
+| macOS Intel | 正在构建，完成验收后补充 |
+
+[版本说明、校验文件与第三方源码](https://github.com/CONAN0/claudeai-releases/releases/tag/v0.2.5-preview.1)
 
 测试版提供手动下载安装。Windows 和 macOS 测试包尚无发行签名，系统可能显示发布者提示。正式签名版将使用本仓库作为更新源，安装前提示保存工作。
 
